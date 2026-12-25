@@ -69,8 +69,8 @@ export default function ChiTietKhoaHoc12Page() {
             <Award size={18} className="text-amber-700" /> Thông tin & Thời hạn chứng chỉ
           </div>
           <ul className="space-y-2 text-[16px] leading-[24px] text-[#1d1d1f]">
-            <li>• <strong>Lịch thi chính thức:</strong> Buổi chiều, thứ 7 - ngày <strong>05-12-2026</strong>.</li>
-            <li>• <strong>Xét tốt nghiệp:</strong> Sinh viên đạt kỳ thi sẽ đủ điều kiện xét tốt nghiệp ngay trong <strong>đợt tháng 12</strong>.</li>
+            <li>• <strong>Lịch thi chính thức:</strong> Buổi chiều, thứ 7 - ngày <strong>đang cập nhật</strong>.</li>
+            <li>• <strong>Xét tốt nghiệp:</strong> Sinh viên đạt kỳ thi sẽ đủ điều kiện xét tốt nghiệp ngay trong <strong>đợt tháng 6/2027</strong>.</li>
             <li>• <strong>Thời hạn giá trị:</strong> Kết quả khảo sát có giá trị sử dụng trong vòng <strong>2 năm</strong>.</li>
           </ul>
         </div>
@@ -86,11 +86,11 @@ export default function ChiTietKhoaHoc12Page() {
                 <span>LỊCH TRÌNH KHOÁ HỌC</span>
               </div>
               <div className="text-[18px] sm:text-[19px] font-bold text-[#1d1d1f] tracking-tight">
-                01/03/2027 → 30/05/2027
+                01/03/2027 → 30/05/2027 "Dự kiến"
               </div>
             </div>
             <div className="space-y-1 text-[14px] leading-relaxed text-[#1d1d1f] pt-3 border-t border-[#e5e5ea]">
-              <p>• <strong>Ngày xếp lịch:</strong> 25/02/2027</p>
+              <p>• <strong>Ngày xếp lịch:</strong> 25/02/2027 "Dự kiến"</p>
               <p className="text-[#515154]">• Lịch học linh hoạt theo thời gian học viên</p>
             </div>
           </div>
