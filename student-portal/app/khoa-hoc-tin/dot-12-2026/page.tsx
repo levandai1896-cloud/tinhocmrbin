@@ -146,7 +146,7 @@ export default function ChiTietKhoaHoc12Page() {
             </div>
             <div className="space-y-1 text-[14px] leading-relaxed text-[#1d1d1f] pt-3 border-t border-[#e5e5ea]">
               <p>• <strong>Lệ phí thi:</strong> 150.000 VNĐ</p>
-              <p className="text-[#515154]">• Lệ phí thi sẽ chuyển khoản đóng vào tháng 11</p>
+              <p className="text-[#515154]">• Lệ phí thi sẽ chuyển khoản đóng vào tháng 04/2027</p>
             </div>
           </div>
 
