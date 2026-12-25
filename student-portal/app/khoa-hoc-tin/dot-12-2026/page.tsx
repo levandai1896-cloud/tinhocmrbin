@@ -59,7 +59,7 @@ export default function ChiTietKhoaHoc12Page() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl font-bold text-[#1d1d1f] tracking-tight uppercase leading-tight max-w-2xl">
-            KHÓA HỌC TIN KHẢO SÁT ĐẦU RA DTU <span className="text-[#b23b35]">12/2026</span>
+            KHÓA HỌC TIN KHẢO SÁT ĐẦU RA DTU <span className="text-[#b23b35]">06/2027</span>
           </h1>
         </div>
 
@@ -86,11 +86,11 @@ export default function ChiTietKhoaHoc12Page() {
                 <span>LỊCH TRÌNH KHOÁ HỌC</span>
               </div>
               <div className="text-[18px] sm:text-[19px] font-bold text-[#1d1d1f] tracking-tight">
-                15/10/2026 → 30/11/2026
+                01/03/2027 → 30/05/2027
               </div>
             </div>
             <div className="space-y-1 text-[14px] leading-relaxed text-[#1d1d1f] pt-3 border-t border-[#e5e5ea]">
-              <p>• <strong>Ngày xếp lịch:</strong> 05/10/2026</p>
+              <p>• <strong>Ngày xếp lịch:</strong> 25/02/2027</p>
               <p className="text-[#515154]">• Lịch học linh hoạt theo thời gian học viên</p>
             </div>
           </div>
@@ -141,7 +141,7 @@ export default function ChiTietKhoaHoc12Page() {
                 <span>Học Phí & Lệ Phí Thi</span>
               </div>
               <div className="text-[18px] sm:text-[19px] font-bold text-[#b23b35] tracking-tight">
-                950.000 VNĐ <span className="text-[13px] font-medium text-[#515154]">/ học viên</span>
+                1.000.000 VNĐ <span className="text-[13px] font-medium text-[#515154]">/ học viên nhóm</span>
               </div>
             </div>
             <div className="space-y-1 text-[14px] leading-relaxed text-[#1d1d1f] pt-3 border-t border-[#e5e5ea]">
