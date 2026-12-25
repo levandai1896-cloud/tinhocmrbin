@@ -93,7 +93,7 @@ export default function HomePage() {
                   KHAI GIẢNG KHOÁ TIN KHẢO SÁT THÁNG 12/2026
                 </span>
                 <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#1d1d1f] leading-[1.08]">
-                  Khoá tin khảo sát đợt tốt nghiệp tháng 12/2026 <br />
+                  Khoá tin khảo sát đợt tốt nghiệp tháng 06/2027 <br />
                 </h1>
               </div>
 
