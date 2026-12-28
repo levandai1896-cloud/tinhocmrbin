@@ -53,7 +53,7 @@ const COURSES: Course[] = [
     status: 'open',
     registerUrl: `https://zalo.me/${CONTACT_PHONE_RAW}`,
     detailUrl: '/khoa-hoc-tin/dot-12-2026',
-    detailButtonText: 'THÔNG TIN KHOÁ KHẢO SÁT T12/2026',
+    detailButtonText: 'THÔNG TIN KHOÁ KHẢO SÁT 06/2027',
   },
   {
     id: 'tin-co-ban-nang-cao',
