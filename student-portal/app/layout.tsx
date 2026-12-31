@@ -26,7 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Đăng ký Khóa Tin Khảo Sát Đầu Ra DTU 06/2027 - Tin Học Mr. Bin"
-            className="block w-full bg-white"
+            className="block w-full bg-white banner-blink"
           >
             <picture>
               <source media="(max-width: 639px)" srcSet="/images/banner-dtu-mobile.png" />
