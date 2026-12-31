@@ -32,7 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <picture>
                 <source media="(max-width: 639px)" srcSet="/images/banner-dtu-mobile.svg" />
                 <img
-                  src="/images/baner-dtu-desktop.png"
+                  src="/images/baner-dtu-desktop2.png"
                   alt="Khóa Tin Khảo Sát Đầu Ra DTU 06/2027 - Tin Học Mr. Bin"
                   className="w-full h-16 sm:h-20 md:h-24 object-cover object-center block"
                 />
