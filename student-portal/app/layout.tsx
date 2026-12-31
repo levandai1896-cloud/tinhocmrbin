@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             className="block w-full bg-white"
           >
             <picture>
-              <source media="(max-width: 639px)" srcSet="/images/banner-dtu-mobile.svg" />
+              <source media="(max-width: 639px)" srcSet="/images/banner-dtu-mobile.png" />
               <img
                 src="/images/baner-dtu-desktop2.png"
                 alt="Khóa Tin Khảo Sát Đầu Ra DTU 06/2027 - Tin Học Mr. Bin"
