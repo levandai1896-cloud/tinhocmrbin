@@ -22,7 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         <div className="fixed bottom-0 inset-x-0 z-50">
           <a
-            href="https://zalo.me/0934304070"
+            href="https://www.binstudydtu.com/khoa-hoc-tin/dot-12-2026"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Đăng ký Khóa Tin Khảo Sát Đầu Ra DTU 06/2027 - Tin Học Mr. Bin"
