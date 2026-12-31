@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1201.14 200" style="enable-background:new 0 0 1201.14 200;" xml:space="preserve">
+<style type="text/css">
+	.st0{clip-path:url(#SVGID_00000021840397895609769510000006515190369926640271_);}
+	.st1{fill:url(#SVGID_00000141430790480227241080000008958959444095940278_);}
+	.st2{fill:url(#SVGID_00000178896628104102714910000015346037466771419554_);}
+	.st3{opacity:0.12;fill:#7563AB;enable-background:new    ;}
+	.st4{opacity:0.16;fill:#5559A7;enable-background:new    ;}
+	.st5{opacity:0.04;fill:#FFFFFF;enable-background:new    ;}
+	.st6{fill:none;stroke:#FFFFFF;stroke-opacity:0.06;}
+	.st7{fill:url(#SVGID_00000155834182756176886890000013154622634428327057_);}
+	.st8{fill:url(#SVGID_00000049206834465555895740000011087765102404612225_);stroke:#C1B4D9;stroke-opacity:0.35;}
+	.st9{fill:#57BF93;}
+	.st10{fill:#ECE8F3;}
+	.st11{font-family:'SegoeUI-Bold';}
+	.st12{font-size:13px;}
+	.st13{fill:#FFFFFF;}
+	.st14{font-size:38px;}
+	.st15{fill:#F9BE24;}
+	.st16{font-family:'MyriadPro-Regular';}
+	.st17{font-size:16px;}
+	.st18{fill:#DED5EA;}
+	.st19{font-family:'SegoeUI';}
+	.st20{fill:#998AC2;}
+	.st21{fill:url(#SVGID_00000085247448598744688510000015155892778169457794_);stroke:#FFFFFF;stroke-opacity:0.18;}
+	.st22{fill:#C1B4D9;}
+	.st23{font-size:12px;}
+	.st24{font-size:30px;}
+	.st25{fill:url(#SVGID_00000135676335053509613770000000723387930850674110_);}
+	.st26{fill:#1F113B;}
+	.st27{font-size:22px;}
+	.st28{fill:#3E2E86;}
+	.st29{fill:none;stroke:#1F113B;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<g>
+	<defs>
+		<path id="SVGID_1_" d="M20.57,0h1160c11.05,0,20,8.95,20,20v160c0,11.05-8.95,20-20,20h-1160c-11.05,0-20-8.95-20-20V20
+			C0.57,8.95,9.52,0,20.57,0z"/>
+	</defs>
+	<clipPath id="SVGID_00000077321245035628955400000003511000292639991478_">
+		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+	</clipPath>
+	<g id="Artboard_Desktop_1200x200" style="clip-path:url(#SVGID_00000077321245035628955400000003511000292639991478_);">
+		
+			<linearGradient id="SVGID_00000080928304923383027490000004722823348512226223_" gradientUnits="userSpaceOnUse" x1="204.0056" y1="385.0639" x2="205.0056" y2="384.0639" gradientTransform="matrix(1200 0 0 -200 -244806.1406 77012.7891)">
+			<stop  offset="0" style="stop-color:#1F113B"/>
+			<stop  offset="0.52" style="stop-color:#3E2E86"/>
+			<stop  offset="1" style="stop-color:#654EA0"/>
+		</linearGradient>
+		<rect x="0.57" style="fill:url(#SVGID_00000080928304923383027490000004722823348512226223_);" width="1200" height="200"/>
+		
+			<linearGradient id="SVGID_00000136403746970994715150000015322105247191766708_" gradientUnits="userSpaceOnUse" x1="203.5764" y1="385.4946" x2="204.5764" y2="384.4946" gradientTransform="matrix(340 0 0 -340 -68295.4141 130918.1484)">
+			<stop  offset="0" style="stop-color:#998AC2;stop-opacity:0.35"/>
+			<stop  offset="1" style="stop-color:#654EA0;stop-opacity:0"/>
+		</linearGradient>
+		<circle style="fill:url(#SVGID_00000136403746970994715150000015322105247191766708_);" cx="1090.57" cy="20" r="170"/>
+		<circle class="st3" cx="960.57" cy="195" r="130"/>
+		<circle class="st4" cx="110.57" cy="180" r="120"/>
+		<path class="st5" d="M0.57,165c213.33-33.33,430-30,650,10s403.33,26.67,550-40v65H0.57V165z"/>
+		<g>
+			<line class="st6" x1="820.57" y1="0" x2="720.57" y2="200"/>
+			<line class="st6" x1="845.57" y1="0" x2="745.57" y2="200"/>
+			<line class="st6" x1="870.57" y1="0" x2="770.57" y2="200"/>
+		</g>
+		
+			<linearGradient id="SVGID_00000134972819212591940350000016097721321320393147_" gradientUnits="userSpaceOnUse" x1="183.8147" y1="384.5639" x2="184.8147" y2="384.5639" gradientTransform="matrix(10 0 0 -200 -1837.5774 77012.7891)">
+			<stop  offset="0" style="stop-color:#F9BE24"/>
+			<stop  offset="1" style="stop-color:#F39E1E"/>
+		</linearGradient>
+		<rect x="0.57" style="fill:url(#SVGID_00000134972819212591940350000016097721321320393147_);" width="10" height="200"/>
+		<g id="Desktop_Badge">
+			
+				<linearGradient id="SVGID_00000170968124908616755360000013640982370843270790_" gradientUnits="userSpaceOnUse" x1="203.3125" y1="379.1376" x2="204.3125" y2="378.1376" gradientTransform="matrix(236 0 0 -30 -47933.1875 11408.127)">
+				<stop  offset="0" style="stop-color:#FFFFFF;stop-opacity:0.14"/>
+				<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0.04"/>
+			</linearGradient>
+			<path style="fill:url(#SVGID_00000170968124908616755360000013640982370843270790_);stroke:#C1B4D9;stroke-opacity:0.35;" d="
+				M63.57,34h206c8.28,0,15,6.72,15,15l0,0c0,8.28-6.72,15-15,15h-206c-8.28,0-15-6.72-15-15l0,0C48.57,40.72,55.29,34,63.57,34z"/>
+			<circle class="st9" cx="67.57" cy="49" r="5"/>
+			<text transform="matrix(1 0 0 1 80.5695 54)" class="st10 st11 st12">ĐANG MỞ ĐĂNG KÝ • 6/2027</text>
+		</g>
+		<text transform="matrix(1 0 0 1 48.5695 114)" class="st13 st11 st14">Khóa Tin Khảo Sát Đầu Ra DTU</text>
+		<g id="Desktop_Features">
+			<text transform="matrix(1 0 0 1 48.5695 152)" class="st15 st16 st17">✓</text>
+			<text transform="matrix(1 0 0 1 58.8976 152)" class="st18 st19 st17"> Ôn sát đề thi thực tế </text>
+			<text transform="matrix(1 0 0 1 230.2491 152)" class="st20 st19 st17">•</text>
+			<text transform="matrix(1 0 0 1 236.7491 152)" class="st18 st19 st17"> </text>
+			<text transform="matrix(1 0 0 1 259.132 152)" class="st15 st16 st17">✓</text>
+			<text transform="matrix(1 0 0 1 269.4601 152)" class="st18 st19 st17"> Đầy đủ Word, Excel, PowerPoint </text>
+			<text transform="matrix(1 0 0 1 519.3507 152)" class="st20 st19 st17">•</text>
+			<text transform="matrix(1 0 0 1 525.8507 152)" class="st18 st19 st17"> </text>
+			<text transform="matrix(1 0 0 1 548.2335 152)" class="st15 st16 st17">✓</text>
+			<text transform="matrix(1 0 0 1 558.5616 152)" class="st18 st19 st17"> Học cùng Mr. Bin</text>
+		</g>
+		<g id="Desktop_ExamDateBox">
+			
+				<linearGradient id="SVGID_00000101078256878439829340000008236029755922415542_" gradientUnits="userSpaceOnUse" x1="202.9487" y1="383.9309" x2="203.9487" y2="382.9309" gradientTransform="matrix(166 0 0 -96 -32940.918 36909.3711)">
+				<stop  offset="0" style="stop-color:#FFFFFF;stop-opacity:0.14"/>
+				<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0.04"/>
+			</linearGradient>
+			<path style="fill:url(#SVGID_00000101078256878439829340000008236029755922415542_);stroke:#FFFFFF;stroke-opacity:0.18;" d="
+				M764.57,52h134c8.84,0,16,7.16,16,16v64c0,8.84-7.16,16-16,16h-134c-8.84,0-16-7.16-16-16V68C748.57,59.16,755.73,52,764.57,52z"
+				/>
+			<text transform="matrix(1 0 0 1 779.2032 84)" class="st22 st11 st23">KỲ THI DỰ KIẾN</text>
+			<text transform="matrix(1 0 0 1 773.1515 122)" class="st13 st11 st24">06/2027</text>
+		</g>
+		<g id="Desktop_CTA">
+			
+				<linearGradient id="SVGID_00000147196799352228091210000012298421160158280114_" gradientUnits="userSpaceOnUse" x1="203.2413" y1="382.7047" x2="204.2413" y2="382.7047" gradientTransform="matrix(218 0 0 -72 -43368.0312 27654.7363)">
+				<stop  offset="0" style="stop-color:#F9BE24"/>
+				<stop  offset="1" style="stop-color:#F39E1E"/>
+			</linearGradient>
+			<path style="fill:url(#SVGID_00000147196799352228091210000012298421160158280114_);" d="M954.57,64h186c8.84,0,16,7.16,16,16v40
+				c0,8.84-7.16,16-16,16h-186c-8.84,0-16-7.16-16-16V80C938.57,71.16,945.73,64,954.57,64z"/>
+			<text transform="matrix(1 0 0 1 966.6334 100)" class="st26 st11 st27">Đăng ký ngay</text>
+			<text transform="matrix(1 0 0 1 956.6772 121)" class="st28 st11 st23">bin.study • Tin Học Mr. Bin</text>
+			<path class="st29" d="M1120.57,93l8,7l-8,7"/>
+		</g>
+	</g>
+</g>
+</svg>

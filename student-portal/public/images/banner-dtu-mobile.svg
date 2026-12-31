@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 800 300" style="enable-background:new 0 0 800 300;" xml:space="preserve">
+<style type="text/css">
+	.st0{clip-path:url(#SVGID_00000027601207567714310550000002342321146662547630_);}
+	.st1{fill:url(#SVGID_00000093176114190531459330000002435315493301160376_);}
+	.st2{fill:url(#SVGID_00000175280601125648382820000002456116234225834142_);}
+	.st3{opacity:0.22;fill:#5559A7;enable-background:new    ;}
+	.st4{opacity:0.05;fill:#FFFFFF;enable-background:new    ;}
+	.st5{fill:url(#SVGID_00000113335682011255392450000010988501727014322319_);}
+	.st6{fill:url(#SVGID_00000142154730692529853600000003688266722908785801_);stroke:#C1B4D9;stroke-opacity:0.38;}
+	.st7{fill:#57BF93;}
+	.st8{fill:#ECE8F3;}
+	.st9{font-family:'SegoeUI-Bold';}
+	.st10{font-size:15px;}
+	.st11{fill:#FFFFFF;}
+	.st12{font-size:40px;}
+	.st13{fill:#DED5EA;}
+	.st14{font-family:'SegoeUI';}
+	.st15{font-size:20px;}
+	.st16{fill:url(#SVGID_00000103261038139755341200000015748808882478956947_);}
+	.st17{fill:#1F113B;}
+	.st18{font-size:26px;}
+	.st19{fill:none;stroke:#1F113B;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<g>
+	<defs>
+		<path id="SVGID_1_" d="M24,0h752c13.25,0,24,10.75,24,24v252c0,13.25-10.75,24-24,24H24c-13.25,0-24-10.75-24-24V24
+			C0,10.75,10.75,0,24,0z"/>
+	</defs>
+	<clipPath id="SVGID_00000063603813556650990780000012818363013793319819_">
+		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+	</clipPath>
+	<g id="Artboard_Mobile_800x300" style="clip-path:url(#SVGID_00000063603813556650990780000012818363013793319819_);">
+		
+			<linearGradient id="SVGID_00000044894378965254542250000009809250299230574476_" gradientUnits="userSpaceOnUse" x1="-19.7622" y1="443.9709" x2="-18.7622" y2="442.9709" gradientTransform="matrix(800 0 0 -300 15809.7314 133191.2656)">
+			<stop  offset="0" style="stop-color:#1F113B"/>
+			<stop  offset="0.55" style="stop-color:#4F2E8E"/>
+			<stop  offset="1" style="stop-color:#6D57A5"/>
+		</linearGradient>
+		<rect style="fill:url(#SVGID_00000044894378965254542250000009809250299230574476_);" width="800" height="300"/>
+		
+			<linearGradient id="SVGID_00000150825190681412039300000000175854414632977583_" gradientUnits="userSpaceOnUse" x1="-20.1005" y1="443.9483" x2="-19.1005" y2="442.9483" gradientTransform="matrix(320 0 0 -320 7012.1709 141933.4531)">
+			<stop  offset="0" style="stop-color:#998AC2;stop-opacity:0.35"/>
+			<stop  offset="1" style="stop-color:#654EA0;stop-opacity:0"/>
+		</linearGradient>
+		<circle style="fill:url(#SVGID_00000150825190681412039300000000175854414632977583_);" cx="740" cy="30" r="160"/>
+		<circle class="st3" cx="40" cy="280" r="140"/>
+		<path class="st4" d="M0,240c166.67-33.33,333.33-28.33,500,15s266.67,30,300-40v85H0V240z"/>
+		
+			<linearGradient id="SVGID_00000055677534281134925300000003015809865188018325_" gradientUnits="userSpaceOnUse" x1="-19.7622" y1="456.6515" x2="-18.7622" y2="456.6515" gradientTransform="matrix(800 0 0 -8 15809.7314 3657.2122)">
+			<stop  offset="0" style="stop-color:#F9BE24"/>
+			<stop  offset="1" style="stop-color:#F39E1E"/>
+		</linearGradient>
+		<rect style="fill:url(#SVGID_00000055677534281134925300000003015809865188018325_);" width="800" height="8"/>
+		<g id="Mobile_Badge">
+			
+				<linearGradient id="SVGID_00000129927922151379467880000002624084580151345070_" gradientUnits="userSpaceOnUse" x1="-20.115" y1="446.619" x2="-19.115" y2="445.619" gradientTransform="matrix(312 0 0 -36 6519.8779 16112.2852)">
+				<stop  offset="0" style="stop-color:#FFFFFF;stop-opacity:0.14"/>
+				<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0.04"/>
+			</linearGradient>
+			<path style="fill:url(#SVGID_00000129927922151379467880000002624084580151345070_);stroke:#C1B4D9;stroke-opacity:0.38;" d="
+				M262,34h276c9.94,0,18,8.06,18,18l0,0c0,9.94-8.06,18-18,18H262c-9.94,0-18-8.06-18-18l0,0C244,42.06,252.06,34,262,34z"/>
+			<circle class="st7" cx="268" cy="52" r="6"/>
+			<text transform="matrix(1 0 0 1 287.9854 57)" class="st8 st9 st10">KỲ THI 06/2027 • MỞ ĐĂNG KÝ</text>
+		</g>
+		<text transform="matrix(1 0 0 1 168.096 124)" class="st11 st9 st12">Tin Khảo Sát Đầu Ra DTU</text>
+		<text transform="matrix(1 0 0 1 201.8652 164)" class="st13 st14 st15">Ôn sát đề thực tế • Học cùng Tin Học Mr. Bin</text>
+		<g id="Mobile_CTA">
+			
+				<linearGradient id="SVGID_00000042733927357692883620000001303086578886681517_" gradientUnits="userSpaceOnUse" x1="-20.0243" y1="444.6144" x2="-19.0243" y2="444.6144" gradientTransform="matrix(370 0 0 -72 7624 32242.2363)">
+				<stop  offset="0" style="stop-color:#F9BE24"/>
+				<stop  offset="1" style="stop-color:#F39E1E"/>
+			</linearGradient>
+			<path style="fill:url(#SVGID_00000042733927357692883620000001303086578886681517_);" d="M231,194h338c8.84,0,16,7.16,16,16v40
+				c0,8.84-7.16,16-16,16H231c-8.84,0-16-7.16-16-16v-40C215,201.16,222.16,194,231,194z"/>
+			<text transform="matrix(1 0 0 1 257.4287 239)" class="st17 st9 st18">Đăng ký khóa 6/2027</text>
+			<path class="st19" d="M542,222l10,8l-10,8"/>
+		</g>
+	</g>
+</g>
+</svg>
