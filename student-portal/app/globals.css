@@ -1,1 +1,30 @@
 @import "tailwindcss";
+
+@keyframes dtuBlink {
+  0%, 82%, 100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  88% {
+    opacity: 0.72;
+    transform: translateY(-1px);
+  }
+  94% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.banner-blink {
+  animation: dtuBlink 4s ease-in-out infinite;
+}
+
+.banner-blink:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner-blink {
+    animation: none;
+  }
+}
