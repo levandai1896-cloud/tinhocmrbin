@@ -141,7 +141,7 @@ export default function ChiTietKhoaHoc12Page() {
                 <span>Học Phí & Lệ Phí Thi</span>
               </div>
               <div className="text-[18px] sm:text-[19px] font-bold text-[#b23b35] tracking-tight">
-                1.000.000 VNĐ <span className="text-[13px] font-medium text-[#515154]">/ học viên nhóm</span>
+                990.000 VNĐ <span className="text-[13px] font-medium text-[#515154]">/ học viên nhóm</span>
               </div>
             </div>
             <div className="space-y-1 text-[14px] leading-relaxed text-[#1d1d1f] pt-3 border-t border-[#e5e5ea]">
